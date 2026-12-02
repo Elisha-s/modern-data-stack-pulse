@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# --- Secrets: never commit ---
+.env
+*.pem
+*.key
+*.cert
+*.pfx
+local.settings.json
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+# --- Databricks and dbt ---
+.databricks/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+# --- OS ---
+.DS_Store
+Thumbs.db
